@@ -1,6 +1,6 @@
 # GMS - Garment Order Management System (Full-Stack)
 
-Welcome to GMS, a comprehensive full-stack web application designed for managing garment production orders, deliveries, employee management, and inventory. This project showcases a complete business management system built with **React** (Frontend), **Node.js + Express** (Backend), and **MongoDB** (Database), featuring secure admin authentication, real-time updates, and professional email notifications.
+Welcome to Garment Management System, a comprehensive full-stack web application designed for managing garment production orders, deliveries, employee management, and inventory. This project showcases a complete business management system built with **React** (Frontend), **Node.js + Express** (Backend), and **MongoDB** (Database), featuring secure admin authentication, real-time updates, and professional email notifications.
 
 ## 🚀 Features
 
